@@ -1,0 +1,1 @@
+Extracted from OpenJLPT 0.2.0 data/json/kanji/n5.json, n4.json, n3.json. Source readings and English meanings are retained. See LICENSE and NOTICE.md.
